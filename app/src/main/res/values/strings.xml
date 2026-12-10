@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">GeoDrift</string>
+
+    <!-- Status & Navigation -->
+    <string name="status_system_active">GPS Palsu Aktif • Sistem</string>
+    <string name="status_local_sim">Simulasi Lokal • Siap</string>
+    <string name="status_idle">GPS Siaga</string>
+    <string name="tab_map_joystick">Peta &amp; Joystick</string>
+    <string name="tab_locations">Lokasi Tersimpan</string>
+    <string name="tab_setup">Panduan &amp; Status</string>
+
+    <!-- Search & Teleport -->
+    <string name="search_hint">Cari tempat atau ketik lat, lng…</string>
+    <string name="action_search">Cari Lokasi</string>
+    <string name="action_clear_search">Hapus Pencarian</string>
+    <string name="action_start_spoof">Aktifkan Lokasi</string>
+    <string name="action_stop_spoof">Hentikan GPS</string>
+    <string name="action_pause_spoof">Jeda</string>
+    <string name="action_resume_spoof">Lanjutkan</string>
+    <string name="action_recenter">Pusatkan ke Pin</string>
+    <string name="action_real_gps">Lokasi Asli Saya</string>
+    <string name="action_zoom_in">Perbesar Peta</string>
+    <string name="action_zoom_out">Perkecil Peta</string>
+
+    <!-- Joystick & Speed -->
+    <string name="joystick_title">Joystick Navigasi</string>
+    <string name="joystick_lock_on">Kunci Arah Aktif</string>
+    <string name="joystick_lock_off">Kunci Arah</string>
+    <string name="joystick_floating">Joystick Melayang</string>
+    <string name="speed_walk">Jalan</string>
+    <string name="speed_jog">Lari</string>
+    <string name="speed_bike">Sepeda</string>
+    <string name="speed_car">Mobil</string>
+    <string name="label_speed_unit">km/j</string>
+    <string name="label_altitude">Alt</string>
+    <string name="label_bearing">Arah</string>
+
+    <!-- Route Mode -->
+    <string name="route_mode_title">Mode Rute</string>
+    <string name="route_add_hint">Tekan lama di peta untuk menambah titik rute</string>
+    <string name="route_play">Jalankan Rute</string>
+    <string name="route_stop">Hentikan Rute</string>
+    <string name="route_clear">Bersihkan Rute</string>
+    <string name="route_loop">Ulangi Rute</string>
+
+    <!-- Presets & Saved -->
+    <string name="saved_title">Lokasi &amp; Riwayat</string>
+    <string name="saved_presets_header">Destinasi Populer</string>
+    <string name="saved_favorites_header">Lokasi Disematkan</string>
+    <string name="saved_recent_header">Riwayat Terakhir</string>
+    <string name="action_pin_current">Sematkan Koordinat Ini</string>
+    <string name="action_jump_here">Pindah ke Sini</string>
+    <string name="dialog_save_title">Simpan Koordinat</string>
+    <string name="dialog_save_name_label">Nama Lokasi</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+
+    <!-- Manual Coordinate Dialog -->
+    <string name="action_manual_coords">Input Koordinat</string>
+    <string name="dialog_coords_title">Teleportasi Koordinat</string>
+    <string name="label_latitude">Latitude (-90 s/d 90)</string>
+    <string name="label_longitude">Longitude (-180 s/d 180)</string>
+    <string name="error_invalid_coords">Format koordinat tidak valid</string>
+
+    <!-- Setup & OS Constraints -->
+    <string name="setup_title">Status &amp; Deteksi Aplikasi Lain</string>
+    <string name="setup_banner_title">Kejelasan Izin Sistem Android</string>
+    <string name="setup_banner_body">Android 6.0+ memblokir perubahan GPS untuk aplikasi lain kecuali aplikasi ini diberi izin Mock Location oleh sistem (melalui Opsi Pengembang, perintah ADB, atau perangkat Root). Tanpa izin tersebut, GeoDrift tetap berjalan dalam Mode Simulasi Lokal.</string>
+    <string name="setup_check_location">Izin Lokasi Perangkat</string>
+    <string name="setup_check_notification">Izin Notifikasi Layanan</string>
+    <string name="setup_check_mock">Otorisasi Mock Location</string>
+    <string name="setup_check_overlay">Izin Joystick Melayang (Opsional)</string>
+    <string name="setup_btn_grant">Berikan Izin</string>
+    <string name="setup_btn_dev_options">Buka Opsi Pengembang</string>
+    <string name="setup_btn_copy_adb">Salin Perintah ADB</string>
+    <string name="setup_btn_overlay">Atur Overlay</string>
+    <string name="setup_granted">Terpasang</string>
+    <string name="setup_pending">Perlu Diatur</string>
+    <string name="setup_optional">Opsional</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">Layanan GPS Real-Time</string>
+    <string name="notif_channel_desc">Menampilkan posisi koordinat simulasi dan kontrol cepat</string>
+    <string name="notif_title_system">GeoDrift Aktif (Sistem)</string>
+    <string name="notif_title_local">GeoDrift Aktif (Simulasi Lokal)</string>
+</resources>

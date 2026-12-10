@@ -1,0 +1,6 @@
+{
+  "name": "GeoDrift",
+  "description": "Aplikasi simulator dan joystick GPS real-time dengan kontrol navigasi mulus, pencarian lokasi, dan simulasi rute.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
